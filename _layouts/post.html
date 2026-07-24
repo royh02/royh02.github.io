@@ -1,18 +1,46 @@
 ---
-layout: default
 ---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <title>{{ page.alt_title | default: page.title }} — Roy Huang</title>
+    {% seo %}
+    <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }} feed" href="{{ '/atom.xml' | relative_url }}">
+    <link rel="icon" type="image/png" href="{{ '/assets/images/icon_big.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/stylesheets/main.css' | relative_url }}">
+  </head>
+  <body data-theme="dark">
+    <header class="blog-topbar">
+      <a class="blog-brand" href="{{ '/' | relative_url }}" aria-label="Back to Roy Huang home">
+        <img src="{{ '/assets/images/icon_big.png' | relative_url }}" alt="">
+        <span>Roy Huang</span>
+      </a>
+      <nav class="blog-nav" aria-label="Writing navigation">
+        <a href="{{ '/' | relative_url }}#work">Work</a>
+        <a class="is-active" href="{{ '/blog/' | relative_url }}">Writing</a>
+        <a href="https://www.linkedin.com/in/royh021/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span class="theme-icon" id="theme-icon">☼</span><span id="theme-label">light</span></button>
+    </header>
 
-{% include page-intro.html %}
+    <main class="blog-main">
+      <a class="blog-back" href="{{ '/blog/' | relative_url }}">← all writing</a>
+      <article class="blog-post">
+        <header class="blog-post-header">
+          <p class="blog-post-meta">{% if page.date %}{{ page.date | date: "%b %-d, %Y" }}{% else %}project notes{% endif %}{% if page.tags %} · {{ page.tags | join: " · " }}{% endif %}</p>
+          <h1>{{ page.alt_title | default: page.title }}</h1>
+          {% if page.sub_title %}<p class="blog-post-subtitle">{{ page.sub_title }}</p>{% endif %}
+          {% if page.actions %}<div class="blog-post-actions">{% for action in page.actions %}<a href="{{ action.url }}" target="_blank" rel="noreferrer">{{ action.label }} ↗</a>{% endfor %}</div>{% endif %}
+        </header>
+        {% if page.introduction %}<div class="blog-introduction">{{ page.introduction | markdownify }}</div>{% endif %}
+        <div class="blog-post-body">{{ content }}</div>
+      </article>
+    </main>
 
-<main id="main" class="page-content" aria-label="Content">
-  <div class="inner">
-    <article class="entry-wrap">
-      <div class="entry-content">
-        {{ content }}
-      </div>
-      {% if site.disqus.shortname %}
-        {% include disqus_comments.html %}
-      {% endif %}
-    </article>
-  </div>
-</main>
+    <footer class="blog-footer"><span>© <span id="year">2026</span> Roy Huang</span><a href="{{ '/' | relative_url }}">back to portfolio ↗</a></footer>
+    <script src="{{ '/assets/javascripts/main.js' | relative_url }}"></script>
+  </body>
+</html>

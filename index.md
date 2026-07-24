@@ -1,6 +1,6 @@
 ---
 layout: null
-title: Roy Huang — Monetizing products
+title: Roy is really awesome
 description: Roy Huang is a software engineer and machine learning researcher building reliable systems for reasoning agents.
 permalink: /
 ---
@@ -10,7 +10,7 @@ permalink: /
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Roy Huang — software engineer and machine learning researcher building reliable systems for reasoning agents.">
-    <title>Roy Huang — Monetizing products</title>
+    <title>Roy is really awesome</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,6 +31,7 @@ permalink: /
         <a class="nav-link" href="#work">Stuff</a>
         <a class="nav-link" href="#github">Code</a>
         <a class="nav-link" href="#research">Papers</a>
+        <a class="nav-link" href="{{ '/blog/' | relative_url }}">Blog</a>
         <a class="nav-link" href="#path">Me</a>
         <a class="nav-link" href="https://www.linkedin.com/in/royh021/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </nav>
@@ -46,10 +47,26 @@ permalink: /
 
     <main>
       <section class="hero section-pad" id="top">
+        <div class="hero-backdrop" aria-hidden="true">
+          <svg class="hero-network" viewBox="0 0 1000 700" preserveAspectRatio="none" role="presentation">
+            <path d="M-40 500C120 350 210 470 345 300S610 185 760 335 925 245 1040 120"></path>
+            <path d="M-30 600C130 520 210 560 360 460S620 390 775 465 920 430 1030 350"></path>
+            <path d="M80 40C210 145 300 80 405 180S650 305 770 190 900 110 1015 205"></path>
+            <circle cx="345" cy="300" r="4"></circle>
+            <circle cx="760" cy="335" r="4"></circle>
+            <circle cx="775" cy="465" r="3"></circle>
+          </svg>
+          <span class="hero-orbit hero-orbit-one"></span>
+          <span class="hero-orbit hero-orbit-two"></span>
+          <span class="hero-particle hero-particle-one"></span>
+          <span class="hero-particle hero-particle-two"></span>
+          <span class="hero-particle hero-particle-three"></span>
+          <span class="hero-focus"></span>
+        </div>
         <div class="hero-copy reveal">
           <p class="eyebrow"><span>01</span> hi, I’m Roy <span class="wave">👋</span></p>
           <h1>I make things<br><em>think.</em></h1>
-          <p class="hero-lede">Software engineer + ML researcher.<br>Currently monetizing products.</p>
+          <p class="hero-lede">Software engineer + ML researcher.<br>Currently monetizing products @ Databricks.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#work">Explore the work <span>↓</span></a>
             <a class="text-link" href="https://github.com/royh02" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
@@ -89,7 +106,19 @@ permalink: /
                 <div class="metric"><strong>2.5<span class="metric-unit">×</span></strong><span>faster RL<br>pipeline</span></div>
               </div>
             </div>
-            <div class="project-signal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="project-visual deepcoder-visual" aria-hidden="true">
+              <span class="visual-overline">training signal / LiveCodeBench</span>
+              <svg viewBox="0 0 420 190" role="presentation">
+                <path class="chart-axis" d="M18 16V164H408"></path>
+                <path class="chart-grid" d="M18 62H408M18 112H408"></path>
+                <path class="chart-curve" pathLength="1" d="M18 145 C42 135 46 132 68 136 S92 113 110 124 S133 96 151 112 S174 92 192 106 S217 78 235 91 S254 70 274 84 S294 65 311 75 S334 54 350 67 S378 44 408 31"></path>
+                <circle class="chart-runner" r="4">
+                  <animateMotion dur="4.2s" repeatCount="indefinite" path="M18 145 C42 135 46 132 68 136 S92 113 110 124 S133 96 151 112 S174 92 192 106 S217 78 235 91 S254 70 274 84 S294 65 311 75 S334 54 350 67 S378 44 408 31"></animateMotion>
+                </circle>
+              </svg>
+              <span class="visual-endpoint">60.6%</span>
+              <span class="visual-caption">RL / code reasoning</span>
+            </div>
           </article>
 
           <article class="project-card project-dark tilt-card reveal reveal-delay-1" data-category="research" data-tilt>
@@ -100,18 +129,39 @@ permalink: /
               <p class="project-summary">An execution engine for LLM actions, designed around post-facto validation, undo, and damage confinement — so agents can do more while humans stay in control.</p>
               <a class="card-link" href="https://arxiv.org/abs/2404.06921" target="_blank" rel="noreferrer">See the paper <span>↗</span></a>
             </div>
-            <div class="goex-visual" aria-hidden="true"><span class="goex-core">undo</span><i></i><i></i><i></i><i></i><b>API</b><b>DB</b><b>LLM</b></div>
+            <div class="project-visual goex-visual" aria-hidden="true">
+              <span class="visual-overline">runtime / reversible actions</span>
+              <svg viewBox="0 0 520 190" role="presentation">
+                <path class="goex-route" d="M110 94H158M286 94H410"></path>
+                <path class="goex-route goex-route-return" d="M410 120H286M158 120H110"></path>
+                <circle class="flow-dot" r="4"><animateMotion dur="2.8s" repeatCount="indefinite" path="M110 94H158"></animateMotion></circle>
+                <circle class="flow-dot flow-dot-delay" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" path="M286 94H410"></animateMotion></circle>
+                <circle class="flow-dot flow-dot-return" r="4"><animateMotion dur="3.2s" repeatCount="indefinite" path="M410 120H286"></animateMotion></circle>
+                <rect class="goex-node" x="28" y="72" height="48" rx="9" width="82"></rect>
+                <rect class="goex-node goex-node-main" x="158" y="56" height="72" rx="12" width="128"></rect>
+                <rect class="goex-node" x="410" y="72" height="48" rx="9" width="82"></rect>
+                <text x="69" y="100">PROMPT</text>
+                <text x="222" y="88">GoEX</text>
+                <text class="goex-subtext" x="222" y="106">undo / validate</text>
+                <text x="451" y="100">ACTION</text>
+              </svg>
+              <span class="visual-caption">contain → execute → revert</span>
+            </div>
           </article>
 
           <article class="project-card project-sand tilt-card reveal reveal-delay-2" data-category="research" data-tilt>
             <div class="project-card-top"><span class="project-number">03 / 03</span><span class="project-type">vision · climate · field robotics</span></div>
             <div class="project-content">
               <p class="project-kicker">AI sensor fusion</p>
-              <h3>Methane / <em>infrared</em></h3>
+              <h3>Methane leak detection</h3>
               <p class="project-summary">A vision-transformer pipeline for methane-leak detection from infrared camera feeds, developed with Squishy Robotics and the Berkeley Expert System Technologies Lab.</p>
               <a class="card-link dark-link" href="https://asmedigitalcollection.asme.org/IMECE/proceedings-abstract/IMECE2024/88698/V011T14A027/1212221" target="_blank" rel="noreferrer">Read the IMECE paper <span>↗</span></a>
             </div>
-            <div class="methane-visual" aria-hidden="true"><div class="heat-map"></div><span class="scan-line"></span><span class="scan-label">CH₄ / detected</span></div>
+            <div class="project-visual methane-visual" aria-hidden="true">
+              <span class="visual-overline">infrared / scan field</span>
+              <div class="thermal-field"><span class="thermal-hotspot"></span><span class="thermal-hotspot thermal-hotspot-two"></span><span class="thermal-scan"></span></div>
+              <span class="visual-caption">signal → decision</span>
+            </div>
           </article>
 
         </div>
@@ -204,21 +254,17 @@ permalink: /
           </div>
         </div>
         <div class="timeline reveal reveal-delay-1">
-          <div class="timeline-item timeline-current"><div class="timeline-date">2025—now</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Databricks</h3><p>Software Engineer</p></div><span class="timeline-tag">monetizing</span></div>
-          <div class="timeline-item"><div class="timeline-date">2025</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Sky Lab × Together AI</h3><p>Machine Learning Researcher · DeepCoder-14B, distributed RL, evaluation</p></div><span class="timeline-tag">research</span></div>
-          <div class="timeline-item"><div class="timeline-date">2023—25</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Sky Lab + BEST Lab</h3><p>LLM runtimes, methane detection, and AI sensor fusion</p></div><span class="timeline-tag">field notes</span></div>
-          <div class="timeline-item"><div class="timeline-date">2020—24</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>UC Berkeley</h3><p>B.A. Computer Science &amp; Data Science · M.S. EECS</p></div><span class="timeline-tag">learned</span></div>
+          <div class="timeline-item timeline-current"><div class="timeline-date">2025—now</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Databricks</h3><p>Software Engineer</p></div><span class="timeline-tag">billing</span></div>
+          <div class="timeline-item"><div class="timeline-date">2025</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Agentica × Together AI</h3><p>Machine Learning Researcher · DeepCoder-14B, distributed RL, evaluation</p></div><span class="timeline-tags"><span class="timeline-tag">RL</span><span class="timeline-tag">post-training</span><span class="timeline-tag">Ray</span></span></div>
+          <div class="timeline-item"><div class="timeline-date">2023—25</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>Sky Lab</h3><p>LLM runtimes, distributed systems, and cloud computing research</p></div><span class="timeline-tags"><span class="timeline-tag">LLM</span><span class="timeline-tag">systems</span><span class="timeline-tag">security</span></span></div>
+          <div class="timeline-item"><div class="timeline-date">2023—25</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>BEST Lab</h3><p>Methane detection, AI sensor fusion, and field robotics</p></div><span class="timeline-tag">multimodal ai</span></div>
+          <div class="timeline-item"><div class="timeline-date">2020—2025</div><div class="timeline-marker"></div><div class="timeline-copy"><h3>UC Berkeley</h3><p>B.A. Computer Science &amp; Data Science · M.S. EECS</p></div><span class="timeline-tag">go bears 🐻</span></div>
         </div>
-      </section>
-
-      <section class="toolkit-section section-pad" aria-labelledby="toolkit-title">
-        <div class="toolkit-copy reveal"><p class="eyebrow"><span>06</span> things I reach for</p><h2 id="toolkit-title">A little bit of<br><em>everything that helps.</em></h2></div>
-        <div class="toolkit-cloud reveal reveal-delay-1"><span class="tool-chip chip-hot">Python</span><span class="tool-chip">PyTorch</span><span class="tool-chip chip-cool">Java</span><span class="tool-chip">JavaScript</span><span class="tool-chip chip-green">Distributed systems</span><span class="tool-chip">React</span><span class="tool-chip">Docker</span><span class="tool-chip chip-hot">RL / RLLM</span><span class="tool-chip">AWS</span><span class="tool-chip chip-cool">OpenCV</span><span class="tool-chip">SQL</span><span class="tool-chip chip-green">Agent runtimes</span></div>
       </section>
 
       <section class="contact-section section-pad" id="contact">
         <div class="contact-card reveal">
-          <div><p class="eyebrow"><span>07</span> come say hi</p><h2>Have a good<br><em>weird problem?</em></h2></div>
+          <div><p class="eyebrow"><span>06</span> come say hi</p><h2>Have a good<br><em>weird problem?</em></h2></div>
           <div class="contact-cta"><p>I like sharp questions, research with an exit ramp, and projects that are a little too ambitious.</p><a class="button button-light" href="https://www.linkedin.com/in/royh021/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a></div>
         </div>
       </section>

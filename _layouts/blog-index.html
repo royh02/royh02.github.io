@@ -1,0 +1,55 @@
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <title>{{ page.title }} — Roy Huang</title>
+    {% seo %}
+    <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }} feed" href="{{ '/atom.xml' | relative_url }}">
+    <link rel="icon" type="image/png" href="{{ '/assets/images/icon_big.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/stylesheets/main.css' | relative_url }}">
+  </head>
+  <body data-theme="dark">
+    <header class="blog-topbar">
+      <a class="blog-brand" href="{{ '/' | relative_url }}" aria-label="Back to Roy Huang home">
+        <img src="{{ '/assets/images/icon_big.png' | relative_url }}" alt="">
+        <span>Roy Huang</span>
+      </a>
+      <nav class="blog-nav" aria-label="Writing navigation">
+        <a href="{{ '/' | relative_url }}#work">Work</a>
+        <a class="is-active" href="{{ '/blog/' | relative_url }}">Writing</a>
+        <a href="https://www.linkedin.com/in/royh021/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false"><span class="theme-icon" id="theme-icon">☼</span><span id="theme-label">light</span></button>
+    </header>
+
+    <main class="blog-main">
+      <header class="blog-index-header">
+        <p class="blog-kicker">writing / markdown</p>
+        <h1>Things I’m<br><em>thinking about.</em></h1>
+        <div class="blog-index-intro">{{ content }}</div>
+      </header>
+
+      <section class="blog-list" aria-label="Writing archive">
+        {% if site.posts.size == 0 %}
+          <p class="blog-empty">First note is loading. Add a Markdown file to <code>_posts/</code> to start the archive.</p>
+        {% else %}
+          {% for post in site.posts %}
+            <article class="blog-card">
+              <p class="blog-post-meta">{{ post.date | date: "%b %-d, %Y" }}{% if post.tags %} · {{ post.tags | join: " · " }}{% endif %}</p>
+              <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+              {% if post.excerpt %}<p>{{ post.excerpt | strip_html | truncatewords: 38 }}</p>{% endif %}
+              <a class="blog-read" href="{{ post.url | relative_url }}">read note <span>↗</span></a>
+            </article>
+          {% endfor %}
+        {% endif %}
+      </section>
+    </main>
+
+    <footer class="blog-footer"><span>© <span id="year">2026</span> Roy Huang</span><a href="{{ '/' | relative_url }}">back to portfolio ↗</a></footer>
+    <script src="{{ '/assets/javascripts/main.js' | relative_url }}"></script>
+  </body>
+</html>

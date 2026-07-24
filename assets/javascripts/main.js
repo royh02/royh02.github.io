@@ -39,6 +39,29 @@
     body.style.setProperty('--pointer-y', event.clientY + 'px');
   }, { passive: true });
 
+  var hero = document.querySelector('.hero');
+  if (hero && !prefersReducedMotion) {
+    var setHeroPointer = function (event) {
+      if (event.pointerType === 'touch') return;
+      var bounds = hero.getBoundingClientRect();
+      var x = (event.clientX - bounds.left) / bounds.width - .5;
+      var y = (event.clientY - bounds.top) / bounds.height - .5;
+      hero.style.setProperty('--hero-x', (x * 120).toFixed(1) + 'px');
+      hero.style.setProperty('--hero-y', (y * 90).toFixed(1) + 'px');
+      hero.style.setProperty('--hero-x-soft', (x * 42).toFixed(1) + 'px');
+      hero.style.setProperty('--hero-y-soft', (y * 30).toFixed(1) + 'px');
+      hero.classList.add('is-hovering');
+    };
+    hero.addEventListener('pointermove', setHeroPointer, { passive: true });
+    hero.addEventListener('pointerleave', function () {
+      hero.style.setProperty('--hero-x', '0px');
+      hero.style.setProperty('--hero-y', '0px');
+      hero.style.setProperty('--hero-x-soft', '0px');
+      hero.style.setProperty('--hero-y-soft', '0px');
+      hero.classList.remove('is-hovering');
+    });
+  }
+
   var revealItems = document.querySelectorAll('.reveal');
   if (prefersReducedMotion || !('IntersectionObserver' in window)) {
     revealItems.forEach(function (item) { item.classList.add('is-visible'); });
