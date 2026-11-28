@@ -67,13 +67,14 @@ async function capture(demo = false) {
   } else $('#camera-welcome').hidden = true;
   for (let index = 0; index < 8; index++) {
     if (generation !== state.generation) return;
+    $('#shot-progress').textContent = `Photo ${index + 1} of 8`;
     $('#pose-prompt').hidden = false;
     $('#pose-prompt').innerHTML = `Photo ${index + 1} of 8 · Get ready <button type="button" id="ready-shot">I'm ready</button>`;
     await new Promise(resolve => $('#ready-shot').addEventListener('click', resolve, { once: true }));
     $('#pose-prompt').innerHTML = `3 · 2 · 1 <span>Get into your pose!</span>`;
     for (let second = Number($('#timer').value); second > 0; second--) {
       if (generation !== state.generation) return;
-      $('#countdown').textContent = `${second} · ${index + 1} / 8`;
+      $('#countdown').textContent = String(second);
       await new Promise(resolve => setTimeout(resolve, 1000));
     }
     if (generation !== state.generation) return;
