@@ -32,6 +32,7 @@ permalink: /
         <a class="nav-link" href="#github">Code</a>
         <a class="nav-link" href="#research">Papers</a>
         <a class="nav-link" href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a class="nav-link" href="{{ '/booth/' | relative_url }}">Photo booth</a>
         <a class="nav-link" href="#path">Me</a>
         <a class="nav-link" href="https://www.linkedin.com/in/royh021/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       </nav>
@@ -162,6 +163,17 @@ permalink: /
               <div class="thermal-field"><span class="thermal-hotspot"></span><span class="thermal-hotspot thermal-hotspot-two"></span><span class="thermal-scan"></span></div>
               <span class="visual-caption">signal → decision</span>
             </div>
+          </article>
+
+          <article class="project-card project-dark tilt-card reveal" data-category="product" data-tilt>
+            <div class="project-card-top"><span class="project-number">04 / 04</span><span class="project-type">product · camera · creative tools</span></div>
+            <div class="project-content">
+              <p class="project-kicker">A little photo booth</p>
+              <h3>Fourfold</h3>
+              <p class="project-summary">A Korean four-cut photo booth for making a set of eight camera shots into a decorated strip of four favorites.</p>
+              <a class="card-link" href="{{ '/booth/' | relative_url }}">Try the photo booth <span>↗</span></a>
+            </div>
+            <div class="project-visual" aria-hidden="true"><span class="visual-overline">eight moments / four favorites</span><div class="thermal-field"><span class="thermal-hotspot"></span><span class="thermal-hotspot thermal-hotspot-two"></span><span class="thermal-scan"></span></div><span class="visual-caption">Fourfold · camera keepsake</span></div>
           </article>
 
         </div>
