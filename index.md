@@ -87,13 +87,14 @@ permalink: /
 
         <div class="filter-bar reveal reveal-delay-1" role="group" aria-label="Filter projects">
           <span class="filter-label">View by</span>
-          <button class="filter-button is-selected" data-filter="all" type="button">All <span>03</span></button>
+          <button class="filter-button is-selected" data-filter="all" type="button">All <span>05</span></button>
           <button class="filter-button" data-filter="research" type="button">Research <span>03</span></button>
+          <button class="filter-button" data-filter="product" type="button">Apps <span>02</span></button>
         </div>
 
         <div class="project-grid">
           <article class="project-card project-featured tilt-card reveal" data-category="research" data-tilt>
-            <div class="project-card-top"><span class="project-number">01 / 03</span><span class="project-type">research · open source</span></div>
+            <div class="project-card-top"><span class="project-number">01 / 05</span><span class="project-type">research · open source</span></div>
             <div class="project-content">
               <div>
                 <p class="project-kicker">RL post-training for code reasoning</p>
@@ -123,7 +124,7 @@ permalink: /
           </article>
 
           <article class="project-card project-dark tilt-card reveal reveal-delay-1" data-category="research" data-tilt>
-            <div class="project-card-top"><span class="project-number">02 / 03</span><span class="project-type">runtime · APIs · databases</span></div>
+            <div class="project-card-top"><span class="project-number">02 / 05</span><span class="project-type">runtime · APIs · databases</span></div>
             <div class="project-content">
               <p class="project-kicker">Autonomous applications</p>
               <h3>GoEX</h3>
@@ -151,7 +152,7 @@ permalink: /
           </article>
 
           <article class="project-card project-sand tilt-card reveal reveal-delay-2" data-category="research" data-tilt>
-            <div class="project-card-top"><span class="project-number">03 / 03</span><span class="project-type">vision · climate · field robotics</span></div>
+            <div class="project-card-top"><span class="project-number">03 / 05</span><span class="project-type">vision · climate · field robotics</span></div>
             <div class="project-content">
               <p class="project-kicker">AI sensor fusion</p>
               <h3>Methane leak detection</h3>
@@ -166,7 +167,7 @@ permalink: /
           </article>
 
           <article class="project-card project-dark tilt-card reveal" data-category="product" data-tilt>
-            <div class="project-card-top"><span class="project-number">04 / 04</span><span class="project-type">product · camera · creative tools</span></div>
+            <div class="project-card-top"><span class="project-number">04 / 05</span><span class="project-type">product · camera · creative tools</span></div>
             <div class="project-content">
               <p class="project-kicker">A little photo booth</p>
               <h3>Fourfold</h3>
@@ -174,6 +175,16 @@ permalink: /
               <a class="card-link" href="https://fourfold-booth-royh02.netlify.app">Try the photo booth <span>↗</span></a>
             </div>
             <div class="project-visual" aria-hidden="true"><span class="visual-overline">eight moments / four favorites</span><div class="thermal-field"><span class="thermal-hotspot"></span><span class="thermal-hotspot thermal-hotspot-two"></span><span class="thermal-scan"></span></div><span class="visual-caption">Fourfold · camera keepsake</span></div>
+          </article>
+
+          <article class="project-card project-lime tilt-card reveal reveal-delay-1" data-category="product" data-tilt>
+            <div class="project-card-top"><span class="project-number">05 / 05</span><span class="project-type">product · AI research · video</span></div>
+            <div class="project-content">
+              <p class="project-kicker">A video newsletter for AI papers</p>
+              <h3>Nabu</h3>
+              <p class="project-summary">I built Nabu to keep up with AI research. It turns papers into narrated videos that walk through the math with animated diagrams, worked examples and links to the original research.</p>
+              <a class="card-link" href="https://nabu-royh02.netlify.app/">Watch Nabu <span>↗</span></a>
+            </div>
           </article>
 
         </div>
